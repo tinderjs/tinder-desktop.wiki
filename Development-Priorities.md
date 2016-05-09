@@ -8,7 +8,7 @@ Currently, here the upcoming dev priorities with links to their respective issue
 5. [~~Support Windows~~]()
 6. [Add edit bio functionality](https://github.com/tinderjs/tinder-desktop/issues/22) **[HELP WANTED]**
 7. [Keyboard and mouse shortcuts]() 
-8. [Add message suggestions based on Cleverbot data]()
+8. [~~Add message suggestions based on Cleverbot data~~]()
 9. [Add photo upload functionality]() **[HELP WANTED]**
 10. [Add an autoliker]() 
 11. [Add functionality to automatically send a new message upon match]() **[HELP WANTED]**
