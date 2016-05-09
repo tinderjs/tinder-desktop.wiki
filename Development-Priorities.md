@@ -5,7 +5,7 @@ Currently, here the upcoming dev priorities with links to their respective issue
 2. [Fix issues with automatic logout being overzealous]() **[HELP WANTED]**
 3. [Show an alert when a new message is received]()
 4. [Finish emoji functionality](https://github.com/tinderjs/tinder-desktop/issues/23) **[HELP WANTED]**
-5. [Support Windows]()
+5. [~~Support Windows~~]()
 6. [Add edit bio functionality](https://github.com/tinderjs/tinder-desktop/issues/22) **[HELP WANTED]**
 7. [Keyboard and mouse shortcuts]() 
 8. [Add message suggestions based on Cleverbot data]()
